@@ -1,0 +1,11 @@
+```qmd
+-[title]::Allegories of Control
+-,:[1]
+-..[title]::Protocol: How Control Exists After Decentralization
+-.,[url]::http://asounder.org/resources/galloway_protocol.pdf
+-:[2]
+-..[title]::Gaming: Essays on Algorithmic Culture
+-.,[url]::http://art.yale.edu/file_columns/0000/1536/galloway_ar_-_gaming_-_essays_on_algorithmic_culture.pdf
+-:[3]
+-..[title]::The Interface Effect
+-.,[url]::http://art.yale.edu/file_columns/0000/1404/galloway_alexander_r_-_the_interface_effect.pdf
