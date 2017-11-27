@@ -1,0 +1,2 @@
+- history: http://www.radicalsoftware.org/e/history.html
+- issues: http://www.radicalsoftware.org/e/browse.html
