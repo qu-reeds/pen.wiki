@@ -1,1 +1,2 @@
 - https://twitter.com/DBahdanau/status/947162065323614208
+- https://twitter.com/TerryUm_ML/status/948539266602323968
