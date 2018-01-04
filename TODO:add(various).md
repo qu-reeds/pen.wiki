@@ -1,1 +1,2 @@
 - https://github.com/vyraun/Megalodon
+- https://www.coursera.org/learn/julia-programming
