@@ -1,3 +1,4 @@
 - https://github.com/vyraun/Megalodon
 - https://www.coursera.org/learn/julia-programming
 - https://github.com/jskDr/keraspp
+- https://github.com/mila-udem/summerschool2015
