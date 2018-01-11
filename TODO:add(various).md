@@ -4,3 +4,4 @@
 - https://github.com/mila-udem/summerschool2015
 - http://guidetodatamining.com
 - http://web.stanford.edu/class/cs224n/index.html
+- http://robertmarks.org/REPRINTS/NS/NS-html/NS-index.htm
