@@ -3,3 +3,4 @@
 - https://github.com/jskDr/keraspp
 - https://github.com/mila-udem/summerschool2015
 - http://guidetodatamining.com
+- http://web.stanford.edu/class/cs224n/index.html
