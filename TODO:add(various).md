@@ -7,3 +7,4 @@
 - http://robertmarks.org/REPRINTS/NS/NS-html/NS-index.htm
 - https://web.stanford.edu/class/cs20si/
 - https://monoskop.org/Ideographies_of_Knowledge
+- https://cs.brown.edu/~rt/gdhandbook/
