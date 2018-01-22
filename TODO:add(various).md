@@ -6,3 +6,4 @@
 - http://web.stanford.edu/class/cs224n/index.html
 - http://robertmarks.org/REPRINTS/NS/NS-html/NS-index.htm
 - https://web.stanford.edu/class/cs20si/
+- https://monoskop.org/Ideographies_of_Knowledge
