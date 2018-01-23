@@ -6,5 +6,7 @@
 - http://web.stanford.edu/class/cs224n/index.html
 - http://robertmarks.org/REPRINTS/NS/NS-html/NS-index.htm
 - https://web.stanford.edu/class/cs20si/
+  - http://web.stanford.edu/class/cs20si/syllabus.html
+  - https://github.com/chiphuyen/stanford-tensorflow-tutorials
 - https://monoskop.org/Ideographies_of_Knowledge
 - https://cs.brown.edu/~rt/gdhandbook/
