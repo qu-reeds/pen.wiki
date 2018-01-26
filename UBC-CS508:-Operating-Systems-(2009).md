@@ -8,7 +8,6 @@ Summary presentations on 45 seminal papers on operating systems (historical pers
 - [Paper Conc-1 - Birrell Programming using Threads - Sara](http://www.cs.ubc.ca/~norm/508/2009W1/summaries/birrell%20paper%2003.pdf)
 - [Paper Conc-2 - Hoare Monitors - Ryan](http://www.cs.ubc.ca/~norm/508/2009W1/summaries/monitors.pdf)
 - [Paper Conc-3 -    Scheduler Activations - Quan (Cary)](http://www.cs.ubc.ca/~norm/508/2009W1/summaries/Conc-3/Scheduler%20Activations.pdf)
-- [Powerpoint](http://www.cs.ubc.ca/~norm/508/2009W1/summaries/Conc-3/Scheduler%20Activations.pptx)
 - [Paper Conc-4 - Threads bad - Tianyu](http://www.cs.ubc.ca/~norm/508/2009W1/summaries/Conc-4/index.html)
 - [Paper Conc-5 - Capriccio - Cong](http://www.cs.ubc.ca/~norm/508/2009W1/summaries/Conc-5/index.html)
 - [Paper Conc-6 - Lazy    Asynchronous I/O - Emalayan](http://www.cs.ubc.ca/~norm/508/2009W1/summaries/Conc-6/index.html)
