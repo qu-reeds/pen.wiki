@@ -1,0 +1,1 @@
+Summary presentations on 45 seminal papers on operating systems (historical perspectives, threads/concurrency/sync., events, RPC, HW/SW-based protections, virtualisation, real-time, P2P, distrib. systems, file systems, sec.) http://www.cs.ubc.ca/~norm/508/2009W1/summaries/
