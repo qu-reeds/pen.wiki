@@ -10,3 +10,4 @@
   - https://github.com/chiphuyen/stanford-tensorflow-tutorials
 - https://monoskop.org/Ideographies_of_Knowledge
 - https://cs.brown.edu/~rt/gdhandbook/
+- https://www.cs.auckland.ac.nz/courses/compsci773s1c/lectures/ImageProcessing-html/topic4.htm
