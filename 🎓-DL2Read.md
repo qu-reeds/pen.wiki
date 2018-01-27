@@ -14,4 +14,4 @@ the rest of this entry is for Dr Yanjun (Jane) Qi's _Deep Learning 2Read_ at UVA
 
 Dr Yanjun Qi (faculty at UVA) [posted](https://twitter.com/Qdatalab/status/937529605992341504) this [list](https://qdata.github.io/deep2Read/aReadingsIndexByTags/):
 
-`TODO`: see `dev-propose` ⠶ [move-wikis-to-local](https://github.com/spin-log/dev-propose/wiki/move-wikis-to-local)
+`TODO`: see `dev-pro`⠶[move-wikis-to-local](https://github.com/spin-log/dev-propose/wiki/move-wikis-to-local)
