@@ -1,2 +1,3 @@
 - http://developer.nvidia.com/object/gpu-gems-3.html
 - https://nlp.stanford.edu/IR-book/information-retrieval-book.html
+- http://ciml.info/
