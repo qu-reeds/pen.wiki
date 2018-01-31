@@ -1,1 +1,2 @@
 - https://fairmlclass.github.io/
+- http://courses.ischool.berkeley.edu/i290-dds/s16/
