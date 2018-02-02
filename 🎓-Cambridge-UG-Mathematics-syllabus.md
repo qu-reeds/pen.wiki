@@ -154,6 +154,51 @@ behaviour' and 'bad behaviour' in basic analysis
 # Part IB
 
 - Part IB consists of:
+  - ## Linear Algebra
+    - vector spaces (introduced in Part IA: Vectors and Matrices) investigated from an abstract axiomatic point of view
+      - introduction to abstract algebra in an already familiar context
+      - foundation for the study of infinite-dimensional vector spaces, required for advanced courses in analysis and physics
+    - application to function spaces and differential and difference operators
+    - a striking result is the Cayley-Hamilton theorem which says (roughly) that any square matrix satisfies the same equation as its eigenvalues (the characteristic equation)
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+    - 
+
+    by the end of which students should be able to:
+      - 
+      - 
+      - 
+      - 
+
+  - ## Groups, Rings, and Modules
+    - 
+    - 
+    - 
+    - 
+
+    by the end of which students should be able to:
+      - 
+      - 
+      - 
+      - 
+
+  - ## Analysis II
+    - 
+    - 
+    - 
+    - 
+
+    by the end of which students should be able to:
+      - 
+      - 
+      - 
+      - 
+
   - ## Metric and Topological Spaces
     - this course shows the value of a very abstract formulation of the idea of continuity developed in Analysis I
     - starts with the general notion of distance in the theory of metric spaces and uses that to motivate the definition of topological space
@@ -164,6 +209,140 @@ behaviour' and 'bad behaviour' in basic analysis
      - appreciate the definitions of metric and topological space and distinguish between standard topological and non-topological properties
      - understand the topological notion of connectedness and its relation to path-connectedness
      - understand the topological notion of compactness, know its significance in basic analysis and be able to apply it to identify standard quotients of topological space
+
+  - ## Geometry
+    - 
+    - 
+    - 
+    - 
+
+    by the end of which students should be able to:
+      - 
+      - 
+      - 
+      - 
+
+  - ## Complex Analysis
+    - 
+    - 
+    - 
+    - 
+
+    by the end of which students should be able to:
+      - 
+      - 
+      - 
+      - 
+
+  - ## Complex Methods
+    - 
+    - 
+    - 
+    - 
+
+    by the end of which students should be able to:
+      - 
+      - 
+      - 
+      - 
+
+  - ## Methods
+    - 
+    - 
+    - 
+    - 
+
+    by the end of which students should be able to:
+      - 
+      - 
+      - 
+      - 
+
+  - ## Variational Principles
+    - motivating example: while the shortest distance between two points in space is a straight line, that between points on the surface of a sphere is a great circle
+      - a great circle is the intersection of the sphere and a plane that passes through its centre point
+      - a great circle is the largest circle that can be drawn on any given sphere
+    - this result can be obtained using variational principles
+      - i.e. by using mathematical techniques which consider variations across all possible routes to minimise distance
+    - variational calculus was developed to solve a deceptively simple problem: what is the route that minimises the transit time between two points for a particle in a gravitational field?
+    - variational principles have much broader application: fundamental components of physics (e.g., those based around conservation laws) can be derived from variational principles from Newton's laws of motion, through EM, QM, to relativity, elegantly exploiting the essential interplay of physical concepts with underlying symmetries
+
+    by the end of which students should be able to:
+     - understand the concepts of a functional, and of a functional derivative
+     - apply constraints to variational problems
+     - appreciate the relationship between variational statements, conservation laws, and symmetries in physics
+
+  - ## Quantum Mechanics
+    - 
+    - 
+    - 
+    - 
+
+    by the end of which students should be able to:
+      - 
+      - 
+      - 
+      - 
+
+  - ## Electromagnetism
+    - 
+    - 
+    - 
+    - 
+
+    by the end of which students should be able to:
+      - 
+      - 
+      - 
+      - 
+
+  - ## Fluid Dynamics
+    - 
+    - 
+    - 
+    - 
+
+    by the end of which students should be able to:
+      - 
+      - 
+      - 
+      - 
+
+  - ## Numerical Analysis
+    - 
+    - 
+    - 
+    - 
+
+    by the end of which students should be able to:
+      - 
+      - 
+      - 
+      -
+ 
+  - ## Statistics
+    - 
+    - 
+    - 
+    - 
+
+    by the end of which students should be able to:
+      - 
+      - 
+      - 
+      - 
+
+  - ## Markov Chains
+    - 
+    - 
+    - 
+    - 
+
+    by the end of which students should be able to:
+      - 
+      - 
+      - 
+      - 
 
   - ## Optimisation
     - a typical problem in optimisation is to find the cheapest way of supplying a set of supermarkets from a set of warehouses
@@ -180,17 +359,3 @@ behaviour' and 'bad behaviour' in basic analysis
      - apply Lagrangian methods to solve problems involving constraints
      - solve problems in linear programming by methods including the simplex algorithm and duality
      - solve network problems by methods using, e.g., the Ford-Fulkerson algorithm and min-cut max-flow theorems
-
-  - ## Variational Principles
-    - motivating example: while the shortest distance between two points in space is a straight line, that between points on the surface of a sphere is a great circle
-      - a great circle is the intersection of the sphere and a plane that passes through its centre point
-      - a great circle is the largest circle that can be drawn on any given sphere
-    - this result can be obtained using variational principles
-      - i.e. by using mathematical techniques which consider variations across all possible routes to minimise distance
-    - variational calculus was developed to solve a deceptively simple problem: what is the route that minimises the transit time between two points for a particle in a gravitational field?
-    - variational principles have much broader application: fundamental components of physics (e.g., those based around conservation laws) can be derived from variational principles from Newton's laws of motion, through EM, QM, to relativity, elegantly exploiting the essential interplay of physical concepts with underlying symmetries
-
-    by the end of which students should be able to:
-     - understand the concepts of a functional, and of a functional derivative
-     - apply constraints to variational problems
-     - appreciate the relationship between variational statements, conservation laws, and symmetries in physics
