@@ -151,69 +151,46 @@ behaviour' and 'bad behaviour' in basic analysis
      - tackle problems in rotating frames
      - solve relativistic problems involving space-time kinematics and simple dynamics
 
+# Part IB
+
 - Part IB consists of:
   - ## Metric and Topological Spaces
     - this course shows the value of a very abstract formulation of the idea of continuity developed in Analysis I
-    - 
-    - 
-    - 
-    - 
-    - 
-    - 
-    - 
-    - 
+    - starts with the general notion of distance in the theory of metric spaces and uses that to motivate the definition of topological space
+    - introduction to key topological ideas of connectedness and compactness, and applications explained
+    - a fresh view emerges of the important results [from Analysis I] that a continuous function on a closed and bounded interval is bounded and attains its bound
 
     by the end of which students should be able to:
-     - ...
-     - 
-     - 
-     - 
-     - 
-     - 
-     - 
-     - 
-     - 
+     - appreciate the definitions of metric and topological space and distinguish between standard topological and non-topological properties
+     - understand the topological notion of connectedness and its relation to path-connectedness
+     - understand the topological notion of compactness, know its significance in basic analysis and be able to apply it to identify standard quotients of topological space
 
   - ## Optimisation
-    - ...
-    - 
-    - 
-    - 
-    - 
-    - 
-    - 
-    - 
-    - 
+    - a typical problem in optimisation is to find the cheapest way of supplying a set of supermarkets from a set of warehouses
+      - more generally, to find the minimum (or maximum) value of a quantity when the variables are subject to certain constraints
+    - practically, the theory in this course is practically extremely important
+      - also interesting applications of ideas introduced earlier in Numbers and Sets and Vectors and Matrices
+    - theory of Lagrange multipliers, linear programming, and network analysis
+    - simplex algorithm
+    - theory of two-person games
+    - some algorithms particularly well-suited to solving the problem of minimising the cost of flow through a network
 
     by the end of which students should be able to:
-     - ...
-     - 
-     - 
-     - 
-     - 
-     - 
-     - 
-     - 
-     - 
+     - understand the nature and importance of convex optimisation
+     - apply Lagrangian methods to solve problems involving constraints
+     - solve problems in linear programming by methods including the simplex algorithm and duality
+     - solve network problems by methods using, e.g., the Ford-Fulkerson algorithm and min-cut max-flow theorems
 
   - ## Variational Principles
-    - ...
-    - 
-    - 
-    - 
-    - 
-    - 
-    - 
-    - 
-    - 
+    - motivating example: while the shortest distance between two points in space is a straight line, that between points on the surface of a sphere is a great circle
+      - a great circle is the intersection of the sphere and a plane that passes through its centre point
+      - a great circle is the largest circle that can be drawn on any given sphere
+    - this result can be obtained using variational principles
+      - i.e. by using mathematical techniques which consider variations across all possible routes to minimise distance
+    - variational calculus was developed to solve a deceptively simple problem: what is the route that minimises the transit time between two points for a particle in a gravitational field?
+    - variational principles have much broader application: fundamental components of physics (e.g., those based around conservation laws) can be derived from variational principles from Newton's laws of motion, through EM, QM, to relativity, elegantly exploiting the essential interplay of physical concepts with underlying symmetries
 
     by the end of which students should be able to:
-     - ...
-     - 
-     - 
-     - 
-     - 
-     - 
-     - 
-     - 
-     - 
+     - understand the concepts of a functional, and of a functional derivative
+     - apply constraints to variational problems
+     - appreciate the relationship between variational statements, conservation laws, and symmetries in physics
