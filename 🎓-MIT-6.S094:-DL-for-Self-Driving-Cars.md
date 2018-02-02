@@ -1,3 +1,3 @@
 - Site: https://selfdrivingcars.mit.edu/
 - References: https://selfdrivingcars.mit.edu/references ([Direct link](https://docs.google.com/spreadsheets/d/1DnfJPZDhrDEB2LTDsqrI4UF-iFtps0LhjjYPBoXJQAc/))
-  - `TODO`: turn into markdown table
+  - processed: https://github.com/spin-doc/MIT6.S094/blob/master/ref-list.md
