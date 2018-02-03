@@ -3,6 +3,35 @@
 - Either choose _Pure and Applied Mathematics_ or _Mathematics with Physics_ as options within Part IA
   - Tripos consists of IA, IB, and II, taken in successive years, part III taken by students who do well
 
+# Contents
+
+- Part IA
+  - Vectors and Matrices
+  - Analysis I
+  - Differential Equations
+  - Probability
+  - Groups
+  - Vector calculus
+  - Numbers and Sets
+  - Dynamics and Relativity
+- Part IB
+  - Linear Algebra
+  - Groups, Rings, and Modules
+  - Analysis II
+  - Metric and Topological Spaces
+  - Geometry
+  - Complex Analysis
+  - Complex Methods
+  - Methods
+  - Variational Principles
+  - Quantum Mechanics
+  - Electromagnetism
+  - Fluid Dynamics
+  - Numerical Analysis
+  - Statistics
+  - Markov Chains
+  - Optimisation
+
 # Part IA
 
 - Part IA consists of:
