@@ -5,32 +5,32 @@
 
 # Contents
 
-- Part IA
-  - Vectors and Matrices
-  - Analysis I
-  - Differential Equations
-  - Probability
-  - Groups
-  - Vector calculus
-  - Numbers and Sets
-  - Dynamics and Relativity
+- [Part IA](#part-ia)
+  - [Vectors and Matrices](#vectors-and-matrices)
+  - [Analysis I](#analysis-i)
+  - [Differential Equations](#differential-equations)
+  - [Probability](#probability)
+  - [Groups](#groups)
+  - [Vector calculus](#vector-calculus)
+  - [Numbers and Sets](#numbers-and-sets)
+  - [Dynamics and Relativity](#dynamics-and-relativity)
 - Part IB
-  - Linear Algebra
-  - Groups, Rings, and Modules
-  - Analysis II
-  - Metric and Topological Spaces
-  - Geometry
-  - Complex Analysis
-  - Complex Methods
-  - Methods
-  - Variational Principles
-  - Quantum Mechanics
-  - Electromagnetism
-  - Fluid Dynamics
-  - Numerical Analysis
-  - Statistics
-  - Markov Chains
-  - Optimisation
+  - [Linear Algebra](#linear-algebra)
+  - [Groups, Rings, and Modules](#groups-rings-and-modules)
+  - [Analysis II](#analysis-ii)
+  - [Metric and Topological Spaces](#metric-and-topological-spaces)
+  - [Geometry](#geometry)
+  - [Complex Analysis](#complex-analysis)
+  - [Complex Methods](#complex-methods)
+  - [Methods](#methods)
+  - [Variational Principles](#variational-principles)
+  - [Quantum Mechanics](#quantum-mechanics)
+  - [Electromagnetism](#electromagnetism)
+  - [Fluid Dynamics](#fluid-dynamics)
+  - [Numerical Analysis](#numerical-analysis)
+  - [Statistics](#statistics)
+  - [Markov Chains](#markov-chains)
+  - [Optimisation](#optimisation)
 
 # Part IA
 
@@ -160,7 +160,8 @@ behaviour' and 'bad behaviour' in basic analysis
      - know elementary number theory and apply this knowledge to solution of simple problems in modular arithmetic
      - understand the concept of countability and identify typical countable and uncountable sets
 
-  - ## Dynamics and Relativity _[Mathematics with Physics specialisation]_
+  - ## Dynamics and Relativity
+    - _[Mathematics with Physics specialisation]_
     - N.B.: assumes knowledge from A-level mechanics modules, in particular from the first 3 modules
     - first look at theoretical physics: important not just for material it contains, also because it serves as a model for the mathematical treatment of all later courses in theoretical physics
     - first 17 lectures on classical dynamics
