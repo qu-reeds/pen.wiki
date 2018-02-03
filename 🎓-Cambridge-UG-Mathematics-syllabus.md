@@ -3,6 +3,8 @@
 - Either choose _Pure and Applied Mathematics_ or _Mathematics with Physics_ as options within Part IA
   - Tripos consists of IA, IB, and II, taken in successive years, part III taken by students who do well
 
+- TODO: add readings from [schedules](http://www.maths.cam.ac.uk/undergrad/course/schedules.pdf)
+
 # Contents
 
 - [Part IA](#part-ia)
