@@ -1,1 +1,2 @@
-- Python notebooks (circa 2017) by Philip Pham https://github.com/ppham27/MLaPP-solutions/
+- Python notebooks Python notebooks to accompany [7 of 28 chapters in] Murphy's ML: APP (circa 2017) by Philip Pham http://www.phillypham.com/projects/Machine%20Learning%3A%20a%20Probabilistic%20Perspective%20in%20Python
+  - 💾 https://github.com/ppham27/MLaPP-solutions/
