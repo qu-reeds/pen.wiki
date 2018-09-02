@@ -1,0 +1,2 @@
+- Course materials: http://web.stanford.edu/class/cs224n/archive/WWW_1617/index.html
+- Lecture videos: https://www.youtube.com/playlist?list=PL3FW7Lu3i5Jsnh1rnUwq_TcylNr7EkRe6
